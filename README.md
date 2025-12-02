@@ -1,4 +1,5 @@
 # Login-Page
 
 
-<img width="1920" height="1008" alt="Screenshot 2025-12-02 225218" src="https://github.com/user-attachments/assets/e397670f-878d-4e97-821e-1febe94f6a41" />
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/9a14211d-0b7d-4eb3-bde1-13a0ec6c29a5" />
+
