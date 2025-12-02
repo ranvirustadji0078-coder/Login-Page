@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Login Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+
+    
+       /* 👇 Background Image Added */
+      background: url('https://github.com/images/signup/bg-darkest-medium@2x.webp') no-repeat center center fixed;
+      background-size: cover;
+      }
+      .cartoon {
+      position: absolute;
+      width: 120px;
+    }
+
+    .one {
+      top: 20%;
+      left: 15%;
+    }
+
+    .two {
+      bottom: 10%;
+      right: 20%;
+    }
+    
+
+      .container {
+      background: rgba(4, 0, 0, 0.9); /* semi-transparent for better visibility */
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+      width: 350px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .input-box {
+      position: relative;
+      margin: 20px 0;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 12px 40px 12px 15px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      background: #0a0303;
+      transition: 0.3s;
+    }
+
+    .input-box input:focus {
+      background: #e0e0e0;
+      transform: scale(1.02);
+    }
+
+    .input-box span {
+      position: absolute;
+      top: 50%;
+      right: 15px;
+      transform: translateY(-50%);
+      color: #888;
+      font-size: 18px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      transform: scale(1.05);
+    }
+
+    .links {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: #2575fc;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+      color: #6c11c6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>LOGIN</h2>
+    <form>
+      <div class="input-box">
+        <input type="text" placeholder="Username" required>
+        <span>👤</span>
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Password" required>
+        <span>🔒</span>
+      </div>
+      <button type="submit" class="btn">Login</button>
+      <div class="links">
+        <a href="#">Forgot Password?</a> | 
+        <a href="#">Sign Up</a>
+      </div>
+      </form>
+  </div>
+</body>
+</html>
